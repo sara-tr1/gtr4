@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تايم سكوير البصرة | الزيارة والتواصل</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="index.html"><span class="mark">TS</span><span>تايم سكوير البصرة<small>BASRA TIMES SQUARE</small></span></a>
+  <nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html">المول والفعاليات</a><a class="active" aria-current="page" href="contact.html">الزيارة والتواصل</a></nav>
+  <a class="nav-button" href="contact.html">خطط ليومك</a>
+</div></header>
+<main>
+  <section class="container page-head"><span class="eyebrow">خطط ليومك</span><h1>جهّز زيارتك القادمة.</h1><p>احسب التكلفة التقديرية أو أنشئ استفساراً تجريبياً.</p></section>
+  <section class="container contact-grid">
+    <div class="form-card"><h2>نموذج الزيارة والاستفسار</h2>
+      <form id="visitForm">
+        <label for="name">الاسم الكامل</label><input id="name" placeholder="اسم تجريبي" maxlength="80" required>
+        <label for="email">البريد الإلكتروني</label><input type="email" id="email" placeholder="demo@example.com" required>
+        <label for="subject">موضوع الاستفسار / النشاط</label>
+        <select id="subject" required><option value="general">استفسار عام</option><option value="bowling" data-price="10000">البولينغ</option><option value="skating" data-price="5000">التزلج على الجليد</option><option value="cinema">السينما</option><option value="shopping">المحلات</option><option value="dining">المطاعم</option></select>
+        <div id="quantityRow" hidden><label for="quantity">عدد الأشخاص</label><input id="quantity" type="number" min="1" max="20" value="1" required></div>
+        <div class="total-box" id="estimate" hidden><div><span>للفرد</span><strong id="unitPrice">0 د.ع</strong></div><div><span>التكلفة التقديرية</span><strong id="totalPrice">0 د.ع</strong></div></div>
+        <label for="message">الرسالة</label><textarea id="message" rows="4" maxlength="500" placeholder="اكتب استفسارك التجريبي" required></textarea>
+        <button class="button full" type="submit">إنشاء قسيمة استفسار تجريبية</button>
+        <p class="note">لا يوجد حجز أو دفع فعلي. الأسعار لأغراض المشروع وفق الأسعار المنشورة وقد تتغير. استخدم بيانات وهمية.</p>
+        <div id="result" class="result" role="status" hidden></div>
+      </form>
+    </div>
+    <aside class="visit-card"><img src="mall.webp" alt="صورة توضيحية لمركز تسوق"><div><h2>معلومات التواصل</h2><h3>الموقع</h3><p>شارع دينار، منطقة الجبيلة، البصرة، العراق.</p><h3>الهاتف</h3><a class="contact-number" dir="ltr" href="tel:+9647713303338">+964 771 330 3338</a><a class="contact-number" dir="ltr" href="tel:+9647822122231">+964 782 212 2231</a><h3>البريد الإلكتروني</h3><a class="email" href="mailto:info@basratimessquare.com">info@basratimessquare.com</a><a class="button outline full" href="https://www.google.com/maps/search/?api=1&amp;query=Basra+Times+Square+Mall+Dinar+Street">الموقع على الخريطة</a><p class="note"><a class="text-link" href="https://basratimessquare.com/?page_id=529">معلومات التواصل الرسمية</a></p></div></aside>
+  </section>
+</main>
+<footer><div class="container footer"><span>تايم سكوير البصرة · مشروع تعليمي مستقل</span><a href="https://basratimessquare.com/">الموقع الرسمي للمول</a></div></footer>
+</body>
+</html>
